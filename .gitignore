@@ -1,0 +1,31 @@
+# Entorno virtual
+venv/
+.env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración de VS Code y otros IDEs
+.vscode/
+.idea/
+
+# Modelos entrenados (puedes versionar solo los finales)
+models/*.pkl
+
+# Datasets grandes
+data/*.csv
+data/*.parquet
+data/*.xlsx
+
+# Archivos de logs
+*.log
+
+# Archivos de notebooks temporales
+.ipynb_checkpoints/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
