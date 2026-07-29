@@ -12,9 +12,6 @@ __pycache__/
 .vscode/
 .idea/
 
-# Modelos entrenados (puedes versionar solo los finales)
-models/*.pkl
-
 # Datasets grandes
 data/*.csv
 data/*.parquet
